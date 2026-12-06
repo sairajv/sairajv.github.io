@@ -245,7 +245,7 @@ defaults:
       path: ""
       type: pages
     values:
-      layout: single
+      layout: minimal
       author_profile: true
   # _teaching
   - scope:
@@ -261,7 +261,7 @@ defaults:
       path: ""
       type: publications
     values:
-      layout: single
+      layout: minimal
       author_profile: true
       share: true
       comments: true

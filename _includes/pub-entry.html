@@ -1,0 +1,11 @@
+<li>
+  <div class="entry-title"><a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a></div>
+  <div class="entry-meta">{{ post.authors }}. <em>{{ post.venue }}</em> {{ post.date | date: "%Y" }}.</div>
+  {% if post.paperurl or post.codeurl or post.slidesurl %}
+  <div class="entry-links">
+    {% if post.paperurl %}<a href="{{ post.paperurl }}">Paper</a>{% endif %}
+    {% if post.codeurl %}<a href="{{ post.codeurl }}">Code</a>{% endif %}
+    {% if post.slidesurl %}<a href="{{ post.slidesurl }}">Slides</a>{% endif %}
+  </div>
+  {% endif %}
+</li>
