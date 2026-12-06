@@ -7,9 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-I am a Ph.D. student in Computer Science at Princeton University, advised by [Prof. Jialin Ding](https://www.cs.princeton.edu/~jd7765). My research is at the intersection of AI and data systems, with a focus on making both more efficient. I have worked on vector indexing, LLM-powered relational queries, agentic search, and KV cache management for LLM serving.
+I am a 1st year Ph.D. student in Computer Science at Princeton University, advised by [Prof. Jialin Ding](https://www.cs.princeton.edu/~jd7765). My research is at the intersection of AI and data systems, with a focus on making both more efficient. I have worked on vector indexing, LLM-powered relational queries, agentic search, and KV cache management for LLM serving.
 
-Previously, I completed my MMath in Computer Science at the University of Waterloo in the Data Systems Group, where I worked with [Prof. M. Tamer Özsu](https://cs.uwaterloo.ca/~tozsu/) on MIRAGE-ANNS, a new graph-based vector index, and was a finalist for the Alumni Gold Medal. I have also spent time at Microsoft Research, working with the DiskANN team on retrieval subagents, at NetApp, building a KV cache manager for LLM serving, and at AWS Redshift as a software engineer. I received my B.S. in Computer Science and Statistics from the University of Illinois at Urbana-Champaign.
+Previously, I completed my MMath in Computer Science at the University of Waterloo in the Data Systems Group, where I worked with [Prof. M. Tamer Özsu](https://cs.uwaterloo.ca/~tozsu/) on MIRAGE-ANNS, a new graph-based vector index, and was a finalist for the Alumni Gold Medal. I have also spent time at Microsoft Research working with the DiskANN team on retrieval subagents, at NetApp, building a KV cache manager for LLM serving, and at AWS Redshift as a software engineer. I received my B.S. in Computer Science and Statistics from the University of Illinois at Urbana-Champaign.
 
 News
 ======
