@@ -1,4 +1,10 @@
-# The order of the links in the header of the website.
+# Links in the header of the website, in order.
 main:
+  - title: "Research"
+    url: /#research
+  - title: "News"
+    url: /#news
   - title: "Publications"
-    url: /publications/
+    url: /#publications
+  - title: "Teaching"
+    url: /#teaching

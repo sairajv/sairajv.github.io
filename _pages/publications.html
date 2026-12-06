@@ -7,14 +7,14 @@ permalink: /publications/
 {% include base_path %}
 
 {% if site.author.googlescholar %}
-  <p class="role">You can also find my articles on <a href="{{ site.author.googlescholar }}">my Google Scholar profile</a>.</p>
+  <p class="muted">You can also find my articles on <a href="{{ site.author.googlescholar }}">my Google Scholar profile</a>.</p>
 {% endif %}
 
 {% for category in site.publication_category %}
   {% assign pubs = site.publications | where: "category", category[0] | reverse %}
   {% if pubs.size > 0 %}
-    <h2>{{ category[1].title }}</h2>
-    <ul class="entries">
+    <h2 class="plain-h2">{{ category[1].title }}</h2>
+    <ul class="pubs">
       {% for post in pubs %}{% include pub-entry.html %}{% endfor %}
     </ul>
   {% endif %}
