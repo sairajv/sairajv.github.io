@@ -284,6 +284,18 @@ strong { font-weight: 600; }
 .entry-org { font-size: 1.05rem; color: var(--muted); margin: 0.1rem 0 0.8rem; }
 .entry p:not([class]) { margin-bottom: 0.9rem; }
 
+/* Experience: no logos, entries separated by a thin rule */
+.timeline--plain .entry {
+  grid-template-columns: minmax(0, 1fr) auto;
+  padding: 1.8rem 0;
+  border-top: 1px solid var(--rule);
+}
+.timeline--plain .entry:first-child { border-top: 0; padding-top: 0.4rem; }
+.timeline--plain .entry::before { display: none; }
+.timeline--plain .entry > * { grid-column: 1 / -1; }
+.timeline--plain .entry h3 { grid-column: 1; padding-top: 0; }
+.timeline--plain .entry-date { grid-column: 2; }
+
 .chips-label {
   font-family: var(--sans);
   font-size: 0.78rem;
@@ -328,6 +340,8 @@ strong { font-weight: 600; }
   .entry-date { margin-top: 0.1rem; }
   .crest { grid-column: 1; grid-row: 1 / span 3; width: 2.8rem; height: 2.8rem; padding: 0.4rem; border-radius: 10px; }
   .entry:not(:last-child)::before { left: 1.4rem; top: 3.4rem; }
+  .timeline--plain .entry { grid-template-columns: 1fr; }
+  .timeline--plain .entry > *, .timeline--plain .entry h3, .timeline--plain .entry-date { grid-column: 1; }
   .rows li { padding-left: 0; }
   .rows li > strong:first-child { position: static; display: block; }
 }
