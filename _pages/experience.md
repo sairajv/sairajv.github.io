@@ -6,10 +6,10 @@ description: "Work experience of Sairaj Voruganti: Princeton University, Microso
 
 <div class="entry" markdown="1">
 
-Jun 2026 – Aug 2026
-{: .entry-label}
-
 ### Research Assistant
+
+Jun 2026 – Aug 2026
+{: .entry-date}
 
 Princeton University · Princeton, NJ
 {: .entry-org}
@@ -20,10 +20,10 @@ Princeton University · Princeton, NJ
 
 <div class="entry" markdown="1">
 
-Jun 2026 – Aug 2026
-{: .entry-label}
-
 ### Research Intern
+
+Jun 2026 – Aug 2026
+{: .entry-date}
 
 Microsoft Research · Remote
 {: .entry-org}
@@ -35,10 +35,10 @@ Microsoft Research · Remote
 
 <div class="entry" markdown="1">
 
-Feb 2023 – May 2026
-{: .entry-label}
-
 ### Research Assistant
+
+Feb 2023 – May 2026
+{: .entry-date}
 
 University of Waterloo · Waterloo, ON
 {: .entry-org}
@@ -51,10 +51,10 @@ University of Waterloo · Waterloo, ON
 
 <div class="entry" markdown="1">
 
-May 2025 – Aug 2025
-{: .entry-label}
-
 ### Software Engineer (Research Focused)
+
+May 2025 – Aug 2025
+{: .entry-date}
 
 NetApp · San Jose, CA
 {: .entry-org}
@@ -70,27 +70,24 @@ NetApp · San Jose, CA
 
 <div class="entry" markdown="1">
 
-Aug 2021 – Dec 2022
-{: .entry-label}
-
 ### Software Engineer
+
+Aug 2021 – Dec 2022
+{: .entry-date}
 
 AWS Redshift · East Palo Alto, CA
 {: .entry-org}
 
 * Owned Restartless Resume, a project that reduced AWS Redshift cluster resume times from minutes to seconds, by writing storage layer code in C and working with other teams within Redshift.
-* Owned and developed an offline tool to dump internal storage contents, making it easier for developers to debug fleet issues.
-* Fixed memory leaks in existing CppUnit tests and helped kick-start the migration of tests to the GUnit framework, making unit tests easier to write.
-* Participated solo in many on-calls, helping debug customer issues in the fleet and deploy the Redshift product in the AWS cloud.
 
 </div>
 
 <div class="entry" markdown="1">
 
-Jun 2019 – Aug 2019
-{: .entry-label}
-
 ### Software Engineering Intern
+
+Jun 2019 – Aug 2019
+{: .entry-date}
 
 Equinix · Sunnyvale, CA
 {: .entry-org}
@@ -102,10 +99,10 @@ Equinix · Sunnyvale, CA
 
 <div class="entry" markdown="1">
 
-Jun 2018 – Aug 2018
-{: .entry-label}
-
 ### Software Engineering Intern
+
+Jun 2018 – Aug 2018
+{: .entry-date}
 
 Equinix · Sunnyvale, CA
 {: .entry-org}
@@ -118,10 +115,10 @@ Equinix · Sunnyvale, CA
 
 <div class="entry" markdown="1">
 
-Jun 2017 – Aug 2017
-{: .entry-label}
-
 ### Software Engineering Intern
+
+Jun 2017 – Aug 2017
+{: .entry-date}
 
 Equinix · Redwood City, CA
 {: .entry-org}
