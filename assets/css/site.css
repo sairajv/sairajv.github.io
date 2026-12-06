@@ -342,6 +342,8 @@ strong { font-weight: 600; }
   .entry:not(:last-child)::before { left: 1.4rem; top: 3.4rem; }
   .timeline--plain .entry { grid-template-columns: 1fr; }
   .timeline--plain .entry > *, .timeline--plain .entry h3, .timeline--plain .entry-date { grid-column: 1; }
+  .hero { grid-template-columns: 1fr; gap: 1.4rem; padding-top: 2.2rem; }
+  .hero-photo { order: -1; width: 7.5rem; height: 7.5rem; margin-top: 0; }
   .rows li { padding-left: 0; }
   .rows li > strong:first-child { position: static; display: block; }
 }
