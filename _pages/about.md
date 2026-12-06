@@ -1,6 +1,7 @@
 ---
 permalink: /
 title: "About"
+description: "Sairaj Voruganti is a Ph.D. student in Computer Science at Princeton University, working on data systems and AI."
 redirect_from: 
   - /about/
   - /about.html
