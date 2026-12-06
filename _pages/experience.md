@@ -4,9 +4,11 @@ permalink: /experience/
 description: "Work experience of Sairaj Voruganti: Princeton University, Microsoft Research, University of Waterloo, NetApp, and AWS Redshift."
 ---
 
-<div class="timeline timeline--plain">
+<div class="timeline">
 
 <div class="entry" markdown="1">
+
+<div class="crest"><img src="/images/schools/princeton.svg" alt="Princeton University"></div>
 
 ### Research Assistant
 
@@ -21,6 +23,8 @@ Worked with [Prof. Jialin Ding](https://www.cs.princeton.edu/~jd7765) on problem
 </div>
 
 <div class="entry" markdown="1">
+
+<div class="crest"><img src="/images/orgs/microsoft.svg" alt="Microsoft"></div>
 
 ### Research Intern
 
@@ -37,6 +41,8 @@ Worked with the DiskANN team on retrieval subagents, identifying ideal context m
 
 <div class="entry" markdown="1">
 
+<div class="crest"><img src="/images/schools/waterloo.png" alt="University of Waterloo"></div>
+
 ### Research Assistant
 
 Feb 2023 – May 2026
@@ -52,6 +58,8 @@ Developed [MIRAGE-ANNS](/publication/mirage-anns), a novel graph-based vector in
 
 <div class="entry" markdown="1">
 
+<div class="crest"><img src="/images/orgs/netapp.svg" alt="NetApp"></div>
+
 ### Software Engineer (Research Focused)
 
 May 2025 – Aug 2025
@@ -66,6 +74,8 @@ First engineer designing and building NetApp's KV Cache Manager to offload KV ca
 </div>
 
 <div class="entry" markdown="1">
+
+<div class="crest"><img src="/images/orgs/aws.svg" alt="Amazon Web Services"></div>
 
 ### Software Engineer
 
