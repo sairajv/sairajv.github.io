@@ -1,10 +1,8 @@
 # Links in the header of the website, in order.
 main:
-  - title: "News"
-    url: /#news
   - title: "Publications"
     url: /#publications
-  - title: "Awards"
-    url: /#awards
-  - title: "Teaching"
-    url: /#teaching
+  - title: "Education"
+    url: /education/
+  - title: "Experience"
+    url: /experience/
