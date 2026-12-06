@@ -29,3 +29,8 @@ Awards
 ======
 * Finalist, Alumni Gold Medal, University of Waterloo (one of three Master's students university-wide)
 * Best Intern Project Award, Equinix (2017)
+
+Teaching
+======
+* Introduction to Database Management (CS 348), Teaching Assistant, University of Waterloo
+* Programming Principles (CS 137), Teaching Assistant, University of Waterloo
