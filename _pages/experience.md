@@ -60,7 +60,7 @@ Developed [MIRAGE-ANNS](/publication/mirage-anns), a novel graph-based vector in
 
 <div class="crest"><img src="/images/orgs/netapp.svg" alt="NetApp"></div>
 
-### Software Engineer (Research Focused)
+### Software Engineering Intern (Research Focused)
 
 May 2025 – Aug 2025
 {: .entry-date}
