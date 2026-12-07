@@ -8,6 +8,8 @@ venue: 'SIGMOD 2025'
 venue_full: 'Proceedings of the ACM on Management of Data, 3(3), June 2025'
 authors: '<strong>Sairaj Voruganti</strong>, M. Tamer Özsu'
 excerpt: 'A graph-based vector index that is constructed up to 6x faster than the state of the art while improving search throughput by up to 2x.'
+cite_key: mirage-anns
+openalex: 'doi:10.1145/3725325'
 links:
   - label: Paper
     url: https://doi.org/10.1145/3725325

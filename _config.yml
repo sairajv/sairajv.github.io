@@ -163,6 +163,7 @@ exclude:
   - talkmap.py
   - talkmap.ipynb
   - CONTRIBUTING.md
+  - scripts
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache

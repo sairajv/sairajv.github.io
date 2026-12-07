@@ -53,9 +53,11 @@
             <h1>{{ page.title }}</h1>
             <p class="pub-authors">{{ page.authors }}</p>
             {% if page.venue_full %}<p class="pub-venue">{{ page.venue_full }}</p>{% endif %}
-            {% if page.links %}
+            {% assign cites = site.data.citations[page.cite_key] %}
+            {% if page.links or cites %}
               <ul class="links">
                 {% for l in page.links %}<li><a href="{{ l.url }}">{{ l.label }}<span aria-hidden="true"> &nearr;</span></a></li>{% endfor %}
+                {% if cites and cites.count > 0 %}<li><a class="cited" href="{{ cites.url }}" title="Citations on {{ cites.source }}, updated automatically">Cited by {{ cites.count }}</a></li>{% endif %}
               </ul>
             {% endif %}
             <div class="prose">{{ content }}</div>

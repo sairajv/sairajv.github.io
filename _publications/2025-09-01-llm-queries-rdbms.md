@@ -8,6 +8,8 @@ venue: 'AIDB @ VLDB 2025'
 venue_full: '6th International Workshop on Applied AI for Database Systems and Applications (AIDB), at VLDB 2025'
 authors: 'Kerem Akillioglu, Anurag Chakraborty, <strong>Sairaj Voruganti</strong>, M. Tamer Özsu'
 excerpt: 'An early look at SQL queries that invoke LLMs, exposing three main issues: enforcing structured outputs, optimizing resource utilization, and improving query planning.'
+cite_key: llm-queries-rdbms
+openalex: 'doi:10.48550/arXiv.2508.20912'
 links:
   - label: arXiv
     url: https://arxiv.org/abs/2508.20912

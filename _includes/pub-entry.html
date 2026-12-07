@@ -3,9 +3,11 @@
   <h3 class="pub-title"><a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a></h3>
   <p class="pub-authors">{{ post.authors }}</p>
   {% if post.excerpt %}<p class="pub-summary">{{ post.excerpt | strip_html | strip }}</p>{% endif %}
-  {% if post.links %}
-  <ul class="links">
-    {% for l in post.links %}<li><a href="{{ l.url }}">{{ l.label }}<span aria-hidden="true"> &nearr;</span></a></li>{% endfor %}
-  </ul>
+  {% assign cites = site.data.citations[post.cite_key] %}
+  {% if post.links or cites %}
+    <ul class="links">
+      {% for l in post.links %}<li><a href="{{ l.url }}">{{ l.label }}<span aria-hidden="true"> &nearr;</span></a></li>{% endfor %}
+      {% if cites and cites.count > 0 %}<li><a class="cited" href="{{ cites.url }}" title="Citations on {{ cites.source }}, updated automatically">Cited by {{ cites.count }}</a></li>{% endif %}
+    </ul>
   {% endif %}
 </li>
