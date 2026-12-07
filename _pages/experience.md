@@ -68,7 +68,7 @@ May 2025 – Aug 2025
 NetApp · San Jose, CA
 {: .entry-org}
 
-First engineer designing and building NetApp's KV Cache Manager to offload KV cache efficiently onto SSD. Implemented session-based prefetching for multi-turn chat scenarios, helping to reduce cold start times in LLM serving, along with RAG-specific optimizations to improve storage efficiency. Led bi-weekly meetings with the Nvidia Dynamo team on NetApp's behalf to collaborate on the KV cache offloading scenario.
+First engineer designing and building NetApp's KV Cache Manager to offload KV cache efficiently onto SSD. Implemented session-based prefetching for multi-turn chat scenarios, helping to reduce cold start times in LLM serving, along with RAG-specific optimizations to improve storage efficiency (patent pending). Led bi-weekly meetings with the Nvidia Dynamo team on NetApp's behalf to collaborate on the KV cache offloading scenario.
 
 
 </div>
