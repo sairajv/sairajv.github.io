@@ -1,12 +1,12 @@
 {
   "llm-queries-rdbms": {
     "count": 7,
-    "source": "Google Scholar",
+    "source": "OpenAlex",
     "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16956034026229491142"
   },
   "mirage-anns": {
     "count": 22,
-    "source": "Google Scholar",
+    "source": "OpenAlex",
     "url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12354366171197294463"
   }
 }
