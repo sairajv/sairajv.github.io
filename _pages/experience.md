@@ -26,15 +26,15 @@ Worked with [Prof. Jialin Ding](https://www.cs.princeton.edu/~jd7765) on problem
 
 <div class="crest"><img src="/images/orgs/microsoft.svg" alt="Microsoft"></div>
 
-### Research Intern
+### Visiting Researcher
 
-Jun 2026 – Aug 2026
+Jun 2026 – Present
 {: .entry-date}
 
 Microsoft Research · Remote
 {: .entry-org}
 
-Worked with the DiskANN team on retrieval subagents, identifying ideal context management strategies and methods to maximize final answer accuracy. Also investigated a new method in adaptive search, outperforming existing static retrievers using methods from active learning and information theory.
+Joined as a Research Intern (Jun – Aug 2026) and continuing as a Visiting Researcher. Working with the DiskANN team on retrieval subagents, identifying ideal context management strategies and methods to maximize final answer accuracy. Also investigated a new method in adaptive search, outperforming existing static retrievers using methods from active learning and information theory.
 
 
 </div>
