@@ -81,7 +81,10 @@ def main():
             entry = {"count": count, "url": link, "source": "Google Scholar"}
         elif work:
             try:
-                entry.update(count=openalex_count(work), source="OpenAlex")
+                count = openalex_count(work)
+                # OpenAlex lags Scholar: never replace a higher number already recorded
+                if count > entry.get("count", 0):
+                    entry.update(count=count, source="OpenAlex")
                 entry.setdefault("url", profile)
             except Exception as err:
                 print("OpenAlex failed for %s: %s" % (key, err))
